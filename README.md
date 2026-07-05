@@ -1,7 +1,11 @@
-<h1 align="center">Hi 👋, I'm Assel Karzhau</h1>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:7aa2f7,100:bb9af7&height=220&section=header&text=Asel%20Karzhau&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Junior%20Data%20Analyst%20%7C%20Information%20Systems%20Student&descAlignY=55&descSize=18"/>
+
+</div>
 
 <h3 align="center">
-Junior Data Analyst | Information Systems Student 
+Data Analytics • SQL • Python • Tableau • Java • Web Development
 </h3>
 
 <p align="center">
@@ -12,17 +16,17 @@ I enjoy turning raw data into meaningful insights and building real-world softwa
 
 ## 👩‍💻 About Me
 
-🎓 Information Systems student at SDU University
+🎓 Information Systems student at SDU University  
 
-📊 Passionate about Data Analytics, Business Intelligence and Database Design
+📊 Passionate about Data Analytics, Business Intelligence and Database Design  
 
-💻 Developed commercial websites for cafés and restaurants using modern web technologies
+💻 Developed commercial websites for cafés and restaurants  
 
-📈 Experienced in data cleaning, SQL analysis, dashboard development and business reporting
+📈 Experienced in data cleaning, SQL analysis, dashboard development and business reporting  
 
-🌱 Currently improving my skills in Data Analytics, Machine Learning and Java
+🌱 Currently improving my skills in Data Analytics, Machine Learning and Java  
 
-⚡ Interested in solving real business problems using data
+⚡ Interested in solving real business problems using data  
 
 ---
 
@@ -30,95 +34,62 @@ I enjoy turning raw data into meaningful insights and building real-world softwa
 
 ### 📊 Data Analytics
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi)
+![Python](https://img.shields.io/badge/Python-7aa2f7?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-bb9af7?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-7dcfff?style=for-the-badge&logo=numpy&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-9ece6a?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7aa2f7?style=for-the-badge&logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-9ece6a?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-ff9e64?style=for-the-badge&logo=tableau&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-e0af68?style=for-the-badge&logo=powerbi&logoColor=black)
 
----
+### 💻 Programming & Web
 
-### 💻 Programming
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
-
----
-
-### 🌐 Web Development
-
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=nextdotjs)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38BDF8?style=for-the-badge&logo=tailwindcss)
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-
----
+![Java](https://img.shields.io/badge/Java-f7768e?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-e0af68?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-7aa2f7?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-7dcfff?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-1a1b27?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-7dcfff?style=for-the-badge&logo=tailwindcss&logoColor=black)
 
 ### 🛠 Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
+![Git](https://img.shields.io/badge/Git-f7768e?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-7aa2f7?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-ff9e64?style=for-the-badge&logo=jupyter&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-1a1b27?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
-# 💼 Experience
+## 💼 Experience
 
 ### 📊 Data Analytics
 
-✔ Data Cleaning
-
-✔ Data Transformation
-
-✔ SQL Query Writing
-
-✔ Business Reporting
-
-✔ Dashboard Development
-
-✔ KPI Analysis
-
-✔ Data Visualization
-
-✔ Business Insights
-
----
+- Data Cleaning
+- Data Transformation
+- SQL Query Writing
+- Business Reporting
+- Dashboard Development
+- KPI Analysis
+- Data Visualization
+- Business Insights
 
 ### 🌐 Commercial Web Development
 
-✔ Developed responsive websites for cafés and restaurants
-
-✔ Built interactive digital menu systems
-
-✔ Worked directly with real clients
-
-✔ Deployed projects using GitHub & Vercel
-
-✔ Managed Git repositories
+- Developed responsive websites for cafés and restaurants
+- Built interactive digital menu systems
+- Worked with real clients
+- Deployed projects using GitHub and Vercel
+- Managed Git repositories and version control
 
 ---
 
-# 📂 Featured Projects
+## 📂 Featured Projects
 
-## 📊 Sales Analytics Dashboard
+### 📊 Sales Analytics Dashboard
 
-**Technologies**
-
-- Python
-- Pandas
-- PostgreSQL
-- Tableau
-- Excel
-
-**Features**
+**Technologies:** Python, Pandas, PostgreSQL, Tableau, Excel  
 
 - Revenue Analysis
 - KPI Dashboard
@@ -128,14 +99,9 @@ I enjoy turning raw data into meaningful insights and building real-world softwa
 
 ---
 
-## 🛒 E-commerce Database
+### 🛒 E-commerce Database
 
-**Technologies**
-
-- PostgreSQL
-- SQL
-
-**Features**
+**Technologies:** PostgreSQL, SQL  
 
 - Database Design
 - Normalization
@@ -146,20 +112,9 @@ I enjoy turning raw data into meaningful insights and building real-world softwa
 
 ---
 
-## ☕ Restaurant Menu Websites
+### ☕ Restaurant Menu Websites
 
-Commercial projects developed for real businesses.
-
-**Technologies**
-
-- Next.js
-- TypeScript
-- React
-- Tailwind CSS
-- GitHub
-- Vercel
-
-**Features**
+**Technologies:** Next.js, TypeScript, React, Tailwind CSS, GitHub, Vercel  
 
 - Responsive Design
 - Interactive Menu
@@ -169,7 +124,7 @@ Commercial projects developed for real businesses.
 
 ---
 
-# 📚 Currently Learning
+## 📚 Currently Learning
 
 - Advanced SQL
 - PostgreSQL Performance
@@ -177,39 +132,42 @@ Commercial projects developed for real businesses.
 - Statistics
 - Data Science
 - Java
+- Spring Boot
 
 ---
 
-# 📈 GitHub Stats
+## 📈 GitHub Stats
 
-<p align="center">
+<div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=assel-karzhau&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=assel-karzhau&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=assel-karzhau&layout=compact&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=assel-karzhau&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
 
-</p>
+</div>
 
----
+<br>
 
-<p align="center">
+<div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=assel-karzhau&theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com?user=assel-karzhau&theme=tokyonight&hide_border=true"/>
 
-</p>
-
----
-
-# 📫 Contact Me
-
-📧 Email: aselkarzhau2018@gmail.com
-
-💻 GitHub: https://github.com/assel-karzhau
-
-💼 LinkedIn: https://linkedin.com/in/assel-karzhau-a7797b394
+</div>
 
 ---
 
-<h3 align="center">
-Thanks for visiting my profile! ⭐
-</h3>
+## 📫 Contact Me
+
+📧 Email: aselkarzhau2018@gmail.com  
+
+💻 GitHub: https://github.com/assel-karzhau  
+
+💼 LinkedIn: добавить ссылку позже  
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,50:7aa2f7,100:1a1b27&height=120&section=footer"/>
+
+</div>
