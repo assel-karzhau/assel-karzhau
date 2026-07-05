@@ -140,17 +140,17 @@ I enjoy turning raw data into meaningful insights and building real-world softwa
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=assel-karzhau&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=assel-karzhau&theme=tokyonight" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=assel-karzhau&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=1800"/>
+<br><br>
 
-</div>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=assel-karzhau&theme=tokyonight" />
 
-<br>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=assel-karzhau&theme=tokyonight" />
 
-<div align="center">
+<br><br>
 
-<img src="https://streak-stats.demolab.com?user=assel-karzhau&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=assel-karzhau&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -162,7 +162,7 @@ I enjoy turning raw data into meaningful insights and building real-world softwa
 
 💻 GitHub: https://github.com/assel-karzhau  
 
-💼 LinkedIn: добавить ссылку позже  
+💼 LinkedIn: www.linkedin.com/in/assel-karzhau-a7797b394
 
 ---
 
